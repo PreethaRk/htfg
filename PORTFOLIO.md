@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/cws)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 1 |
-| Implementations stored | 1 |
+| Problems archived | 2 |
+| Implementations stored | 2 |
 | Platforms | 1 |
 | Languages | 1 |
 
@@ -18,7 +18,7 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/cws)
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 1 | 100% |
+| Medium | 2 | 100% |
 | Hard | 0 | 0% |
 | Unknown | 0 | 0% |
 
@@ -32,24 +32,26 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/cws)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Two-Pointers | 1 | 100% |
+| Strings | 1 | 50% |
+| Two-Pointers | 1 | 50% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `java` | 1 | 100% |
+| `java` | 2 | 100% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 1 |
+| LeetCode | 2 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [3. Longest Substring Without Repeating Characters](./LeetCode/Strings/0003-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters-optimal.java) | Strings | Medium | `java` | 2026-12-11 |
 | LeetCode | [3983. Subsequence After One Replacement](./LeetCode/Two-Pointers/3983-subsequence-after-one-replacement/subsequence-after-one-replacement-optimal.java) | Two-Pointers | Medium | `java` | 2026-12-11 |
 
 ## Repository Navigation

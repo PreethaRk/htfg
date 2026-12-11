@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **1**
-- Implementations stored: **1**
+- Problems archived: **2**
+- Implementations stored: **2**
 - Platforms covered: **1**
 - Languages used: **1**
 
@@ -12,7 +12,7 @@
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 1 | 100% |
+| Medium | 2 | 100% |
 | Hard | 0 | 0% |
 | Unknown | 0 | 0% |
 
@@ -20,16 +20,18 @@
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Two-Pointers | 1 | 100% |
+| Strings | 1 | 50% |
+| Two-Pointers | 1 | 50% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `java` | 1 | 100% |
+| `java` | 2 | 100% |
 
 ## Recent Additions
 
+- **LeetCode** — 3. Longest Substring Without Repeating Characters (`java`, 2026-12-11)
 - **LeetCode** — 3983. Subsequence After One Replacement (`java`, 2026-12-11)
 
 Last updated: 2026-12-11 (UTC)
